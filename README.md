@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-PEGH010506HNERRGA0
+PEGH010506HNERRGA0
